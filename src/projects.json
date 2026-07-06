@@ -1,5 +1,14 @@
 [
   {
+    "key": "relevantxkcd",
+    "title": "Relevant xkcd",
+    "description": "Find the xkcd comic that fits a conversation by searching remembered phrases, ideas, titles, hover text, or visible comic text.",
+    "technical": "Runs entirely in the browser using a generated static search index.",
+    "url": "/relevantxkcd",
+    "source": "https://github.com/taylorvance/relevantxkcd",
+    "tags": ["reactjs", "utility", "showcase"]
+  },
+  {
     "key": "traingame",
     "title": "Traingame (working title)",
     "description": "Railway path-building puzzle board game for kids.",
