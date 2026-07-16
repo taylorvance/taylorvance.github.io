@@ -6,6 +6,7 @@
     "technical": "Runs entirely in the browser using a generated static search index.",
     "url": "/relevantxkcd",
     "source": "https://github.com/taylorvance/relevantxkcd",
+    "media": [{ "type": "img", "src": "/imgs/xkcd.png" }],
     "tags": ["reactjs", "utility", "showcase"]
   },
   {
@@ -14,6 +15,11 @@
     "description": "Railway path-building puzzle board game for kids.",
     "url": "/traingame",
     "source": "https://github.com/taylorvance/traingame",
+    "media": [
+      { "type": "img", "src": "/imgs/train/finish.png" },
+      { "type": "img", "src": "/imgs/train/play.png" },
+      { "type": "img", "src": "/imgs/train/start.png" }
+    ],
     "tags": ["game", "reactjs", "prototype"]
   },
   {
@@ -22,7 +28,11 @@
     "description": "Simple word ladder game. Play in classic mode or endless/timed mode.",
     "url": "/wordlink",
     "source": "https://github.com/taylorvance/wordlink",
-    "media": [{ "type": "img", "src": "/imgs/wordlink.jpg" }],
+    "media": [
+      { "type": "img", "src": "/imgs/word/title.jpg" },
+      { "type": "img", "src": "/imgs/word/timed-warn.jpg" },
+      { "type": "img", "src": "/imgs/word/timed-over.png" }
+    ],
     "tags": ["game", "reactjs", "showcase"]
   },
   {
