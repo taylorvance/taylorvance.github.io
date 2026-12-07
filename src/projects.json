@@ -1,5 +1,19 @@
 [
   {
+    "key": "chancechess",
+    "title": "Chance Chess",
+    "description": "",
+    "technical": "",
+    "url": "/chancechess",
+    "source": "https://github.com/taylorvance/chancechess",
+    "media": [
+      { "type": "img", "src": "/imgs/chancechess/logo.svg" },
+      { "type": "img", "src": "/imgs/chancechess/board.png" },
+      { "type": "img", "src": "/imgs/chancechess/odds.png" }
+    ],
+    "tags": ["game", "reactjs", "showcase"]
+  },
+  {
     "key": "relevantxkcd",
     "title": "Relevant xkcd",
     "description": "Find the xkcd comic that fits a conversation by searching remembered phrases, ideas, titles, hover text, or visible comic text.",
